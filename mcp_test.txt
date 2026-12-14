@@ -1,0 +1,1 @@
+hello from frm_mcp_test.bat
